@@ -1,4 +1,4 @@
-# 📟 Bioinstrumentación y sensores — ESP32-S3
+# 📟 BioSensor-Labs — Bioinstrumentación y sensores con ESP32-S3
 
 ![ESP32-S3](https://img.shields.io/badge/ESP32--S3-E7352C?style=flat&logo=espressif&logoColor=white) ![Arduino C++](https://img.shields.io/badge/Arduino%20C++-00979D?style=flat&logo=arduino&logoColor=white) ![BLE](https://img.shields.io/badge/BLE-0082FC?style=flat&logo=bluetooth&logoColor=white)
 
